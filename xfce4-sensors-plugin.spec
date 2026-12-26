@@ -2,12 +2,12 @@
 Summary:	Sensors plugin for the Xfce panel
 Summary(pl.UTF-8):	Wtyczka sensorów dla panelu Xfce
 Name:		xfce4-sensors-plugin
-Version:	1.5.0
+Version:	1.5.1
 Release:	1
 License:	GPL v2
 Group:		X11/Applications
 Source0:	https://archive.xfce.org/src/panel-plugins/xfce4-sensors-plugin/1.5/%{name}-%{version}.tar.xz
-# Source0-md5:	b6a3533605f397c3393f92881461ec5a
+# Source0-md5:	b2c87a832c326fa2633edd198bd802e4
 URL:		https://goodies.xfce.org/projects/panel-plugins/xfce4-sensors-plugin
 BuildRequires:	gettext-tools
 BuildRequires:	glib2-devel >= 1:2.50.0
